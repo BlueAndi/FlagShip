@@ -14,7 +14,7 @@ def generate_launch_description() -> LaunchDescription:
     """Create launch description for slam_toolbox online async mode."""
 
     slam_params_file = os.path.join(
-        get_package_share_directory('FlagShip'),
+        get_package_share_directory('flagship'),
         'config',
         'slam_toolbox_params.yaml'
     )
@@ -28,7 +28,7 @@ def generate_launch_description() -> LaunchDescription:
         DeclareLaunchArgument(
             'slam_params_file',
             default_value=os.path.join(
-                get_package_share_directory('FlagShip'),
+                get_package_share_directory('flagship'),
                 'config',
                 'slam_toolbox_params.yaml'
             ),
